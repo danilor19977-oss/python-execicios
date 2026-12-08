@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Arquivos gerados pelo programa (o estoque.json de exemplo continua versionado)
+historico.json
+estoque.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
